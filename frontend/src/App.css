@@ -1,0 +1,43 @@
+/* Thêm các kiểu tùy chỉnh */
+.ant-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+}
+
+.ant-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.ant-btn-primary {
+  background: #1890ff;
+  border-color: #1890ff;
+}
+
+.ant-btn-primary:hover {
+  background: #40a9ff;
+  border-color: #40a9ff;
+}
+
+.banner {
+  background: url('https://img.freepik.com/premium-photo/laptops-sale-counter-computer-store_1127-24349.jpg?semt=ais_hybrid&w=740&q=80') no-repeat center/cover;
+  padding: 60px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .ant-list-grid .ant-list-item {
+    width: 50% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .ant-list-grid .ant-list-item {
+    width: 100% !important;
+  }
+  .banner {
+    padding: 30px 10px;
+  }
+}
